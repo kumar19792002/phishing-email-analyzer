@@ -1,0 +1,31 @@
+Return-Path: <billing@acme-supplies.example>
+Received: from mail.acme-supplies.example (mail.acme-supplies.example
+ [192.0.2.55]) by mx.baruch.example; Wed, 9 Dec 2026 11:30:12 -0500
+Authentication-Results: mx.baruch.example; spf=softfail
+ smtp.mailfrom=acme-supplies.example; dkim=none; dmarc=none
+From: Accounts Receivable <billing@acme-supplies.example>
+To: student@baruch.example
+Subject: Invoice attached - payment failed
+Date: Wed, 09 Dec 2026 11:30:00 -0500
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1372431952436865229=="
+
+--===============1372431952436865229==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Your last payment failed. Invoice attached. Please enable editing to view it.
+
+Regards
+
+--===============1372431952436865229==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_10432.pdf.docm"
+MIME-Version: 1.0
+
+UEsDBCBmYWtlIG1hY3JvIGRvY3VtZW50IGJ5dGVz
+
+--===============1372431952436865229==--
